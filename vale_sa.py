@@ -622,8 +622,7 @@ pagina = st.sidebar.radio(
 st.sidebar.markdown("---")
 
 st.sidebar.write(
-    "Criado por Fernando Henrique M. Rossignolli, Israel Gomes Galdino, "
-    "Luigi Sanches Silva, Luis Felipe de Souza Ferreira e João Pedro Barreto de Almeida")
+    "Criado por Fernando Henrique M. Rossignolli")
 
 st.sidebar.write(
     "Todos os dados foram retirados de fontes oficiais da Vale S.A. \n https://vale.com/pt/comunicados-resultados-apresentacoes-e-relatorios")
