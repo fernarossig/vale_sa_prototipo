@@ -17,7 +17,7 @@ BASE_DIR = Path(__file__).resolve().parent
 #ícone do app
 BASE_DIR = Path(__file__).resolve().parent
 
-# Configuração da página com título e ícone personalizado
+#configuração da página com título e ícone personalizado
 st.set_page_config(
     page_title="Dashboard Vale S.A.",
     page_icon=str(BASE_DIR / "VALE_ICONE.png"),
